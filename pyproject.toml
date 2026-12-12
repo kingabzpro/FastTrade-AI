@@ -30,7 +30,7 @@ Issues = "https://github.com/kingabzpro/FastTrade-AI/issues"
 
 [project.optional-dependencies]
 forecast = [
-    "chronos-forecasting==2.3.2",
+    "chronos-forecasting==3.0.0",
 ]
 
 [dependency-groups]
